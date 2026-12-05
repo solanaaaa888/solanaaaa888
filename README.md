@@ -17,9 +17,9 @@ New Era University
 - [Oracle AI Database 2026 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=3674281CF1D5CC49C487DE686BF2BCFF7D366B282A462D1D83D6B17E4300A1AA)
 - [Oracle Cloud Infrastructure 2026 Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=79E611AF1315EF7DC43DCD0CC9453A5F7713134FE7A86A83E627E2F15705A69D)
 
-### 🛠️ Technical Skills & Technologies
+###  Technical Skills & Technologies
 
-**💻 Languages & Web Development**
+** Languages & Web Development**
 
 ![Java](https://img.shields.io/badge/JAVA-805DA8?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-D9C3F0?style=for-the-badge&logo=javascript&logoColor=49345F)
@@ -28,14 +28,14 @@ New Era University
 ![CSS](https://img.shields.io/badge/CSS-D9C3F0?style=for-the-badge&logo=css3&logoColor=49345F)
 ![React](https://img.shields.io/badge/REACT-C8B18E?style=for-the-badge&logo=react&logoColor=49345F)
 
-**☁️ Databases & Cloud Platforms**
+** Databases & Cloud Platforms**
 
 ![Oracle](https://img.shields.io/badge/ORACLE-C8B18E?style=for-the-badge&logo=oracle&logoColor=49345F)
 ![IBM Db2 Cloud](https://img.shields.io/badge/IBM%20DB2%20CLOUD-805DA8?style=for-the-badge&logo=ibm&logoColor=white)
 ![Supabase](https://img.shields.io/badge/SUPABASE-D9C3F0?style=for-the-badge&logo=supabase&logoColor=49345F)
 ![SQL](https://img.shields.io/badge/SQL-805DA8?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**🎨 IDEs & Design Tools**
+** IDEs & Design Tools**
 
 ![VS Code](https://img.shields.io/badge/VS%20CODE-D9C3F0?style=for-the-badge&logo=visualstudiocode&logoColor=49345F)
 ![PyCharm](https://img.shields.io/badge/PYCHARM-C8B18E?style=for-the-badge&logo=pycharm&logoColor=49345F)
@@ -44,7 +44,7 @@ New Era University
 ![Jaspersoft Studio](https://img.shields.io/badge/JASPERSOFT%20STUDIO-C8B18E?style=for-the-badge)
 ![Lucidchart](https://img.shields.io/badge/LUCIDCHART-805DA8?style=for-the-badge&logo=lucid&logoColor=white)
 
-**⚙️ Version Control & AI Tools**
+** Version Control & AI Tools**
 
 ![Git](https://img.shields.io/badge/GIT-805DA8?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-D9C3F0?style=for-the-badge&logo=github&logoColor=49345F)
