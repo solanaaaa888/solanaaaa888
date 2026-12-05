@@ -1,8 +1,10 @@
 # Hi there, I'm Merlyn Angel Fadrilan! 👋
 
+
 I'm a Computer Science student at New Era University with a strong interest in software development, programming, and database management. I'm also keen on UI/UX design, especially creating intuitive, visually appealing, user-friendly digital experiences. I continuously build my technical knowledge and problem-solving skills through coursework and hands-on learning, while exploring emerging technologies and building practical solutions. My goal is to become a well-rounded software developer with a strong foundation in both technology and design.
 
 ---
+
 
 ### Education
 
@@ -11,6 +13,7 @@ New Era University
 2025 – Present
 
 ---
+
 
 ### Certifications
 
@@ -21,7 +24,9 @@ New Era University
 
 ---
 
+
 ###  Technical Skills & Technologies
+
 
 **Languages & Web Development**
 
@@ -32,12 +37,14 @@ New Era University
 ![CSS](https://img.shields.io/badge/CSS-D9C3F0?style=for-the-badge&logo=css3&logoColor=49345F)
 ![React](https://img.shields.io/badge/REACT-C8B18E?style=for-the-badge&logo=react&logoColor=49345F)
 
+
 **Databases & Cloud Platforms**
 
 ![Oracle](https://img.shields.io/badge/ORACLE-C8B18E?style=for-the-badge&logo=oracle&logoColor=49345F)
 ![IBM Db2 Cloud](https://img.shields.io/badge/IBM%20DB2%20CLOUD-805DA8?style=for-the-badge&logo=ibm&logoColor=white)
 ![Supabase](https://img.shields.io/badge/SUPABASE-D9C3F0?style=for-the-badge&logo=supabase&logoColor=49345F)
 ![SQL](https://img.shields.io/badge/SQL-805DA8?style=for-the-badge&logo=sqlite&logoColor=white)
+
 
 **IDEs & Design Tools**
 
@@ -48,6 +55,7 @@ New Era University
 ![Jaspersoft Studio](https://img.shields.io/badge/JASPERSOFT%20STUDIO-C8B18E?style=for-the-badge)
 ![Lucidchart](https://img.shields.io/badge/LUCIDCHART-805DA8?style=for-the-badge&logo=lucid&logoColor=white)
 
+
 **Version Control & AI Tools**
 
 ![Git](https://img.shields.io/badge/GIT-805DA8?style=for-the-badge&logo=git&logoColor=white)
@@ -56,6 +64,7 @@ New Era University
 ![Antigravity](https://img.shields.io/badge/ANTIGRAVITY-805DA8?style=for-the-badge&logo=google&logoColor=white)
 
 ---
+
 
 ### Connect With Me
 
