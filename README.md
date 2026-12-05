@@ -17,45 +17,39 @@ New Era University
 - [Oracle AI Database 2026 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=3674281CF1D5CC49C487DE686BF2BCFF7D366B282A462D1D83D6B17E4300A1AA)
 - [Oracle Cloud Infrastructure 2026 Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=79E611AF1315EF7DC43DCD0CC9453A5F7713134FE7A86A83E627E2F15705A69D)
 
-###  Technical Skills & Technologies
+### 🛠️ Technical Skills & Technologies
 
-**Programming Languages**
+**💻 Languages & Web Development**
 
-![Java](https://img.shields.io/badge/Java-805DA8?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-D9C3F0?style=flat-square&logo=javascript&logoColor=49345F)
-![Python](https://img.shields.io/badge/Python-805DA8?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-C8B18E?style=flat-square)
+![Java](https://img.shields.io/badge/JAVA-805DA8?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-D9C3F0?style=for-the-badge&logo=javascript&logoColor=49345F)
+![Python](https://img.shields.io/badge/PYTHON-C8B18E?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-805DA8?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-D9C3F0?style=for-the-badge&logo=css3&logoColor=49345F)
+![React](https://img.shields.io/badge/REACT-C8B18E?style=for-the-badge&logo=react&logoColor=49345F)
 
-**Web Development & Frameworks**
+**☁️ Databases & Cloud Platforms**
 
-![HTML](https://img.shields.io/badge/HTML-805DA8?style=flat-square)
-![CSS](https://img.shields.io/badge/CSS-D9C3F0?style=flat-square)
-![React](https://img.shields.io/badge/React-805DA8?style=flat-square&logo=react&logoColor=white)
+![Oracle](https://img.shields.io/badge/ORACLE-C8B18E?style=for-the-badge&logo=oracle&logoColor=49345F)
+![IBM Db2 Cloud](https://img.shields.io/badge/IBM%20DB2%20CLOUD-805DA8?style=for-the-badge&logo=ibm&logoColor=white)
+![Supabase](https://img.shields.io/badge/SUPABASE-D9C3F0?style=for-the-badge&logo=supabase&logoColor=49345F)
+![SQL](https://img.shields.io/badge/SQL-805DA8?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Databases & Cloud Platforms**
+**🎨 IDEs & Design Tools**
 
-![Oracle](https://img.shields.io/badge/Oracle-C8B18E?style=flat-square&logo=oracle&logoColor=white)
-![IBM Db2 Cloud](https://img.shields.io/badge/IBM%20Db2%20Cloud-805DA8?style=flat-square&logo=ibm&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-D9C3F0?style=flat-square&logo=supabase&logoColor=49345F)
+![VS Code](https://img.shields.io/badge/VS%20CODE-D9C3F0?style=for-the-badge&logo=visualstudiocode&logoColor=49345F)
+![PyCharm](https://img.shields.io/badge/PYCHARM-C8B18E?style=for-the-badge&logo=pycharm&logoColor=49345F)
+![Eclipse IDE](https://img.shields.io/badge/ECLIPSE%20IDE-805DA8?style=for-the-badge&logo=eclipseide&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ%20IDEA-D9C3F0?style=for-the-badge&logo=intellijidea&logoColor=49345F)
+![Jaspersoft Studio](https://img.shields.io/badge/JASPERSOFT%20STUDIO-C8B18E?style=for-the-badge)
+![Lucidchart](https://img.shields.io/badge/LUCIDCHART-805DA8?style=for-the-badge&logo=lucid&logoColor=white)
 
-**Development Environments & Design Tools**
+**⚙️ Version Control & AI Tools**
 
-![VS Code](https://img.shields.io/badge/VS%20Code-805DA8?style=flat-square&logo=visualstudiocode&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-D9C3F0?style=flat-square&logo=pycharm&logoColor=49345F)
-![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-805DA8?style=flat-square&logo=eclipseide&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-C8B18E?style=flat-square)
-![Jaspersoft Studio](https://img.shields.io/badge/Jaspersoft%20Studio-D9C3F0?style=flat-square)
-![Lucidchart](https://img.shields.io/badge/Lucidchart-805DA8?style=flat-square)
-
-**Version Control**
-
-![Git](https://img.shields.io/badge/Git-805DA8?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-C8B18E?style=flat-square&logo=github&logoColor=white)
-
-**AI-Assisted Development Tools**
-
-![Claude](https://img.shields.io/badge/Claude-D9C3F0?style=flat-square&logo=claude&logoColor=49345F)
-![Antigravity](https://img.shields.io/badge/Antigravity-805DA8?style=flat-square&logo=google&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-805DA8?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-D9C3F0?style=for-the-badge&logo=github&logoColor=49345F)
+![Claude](https://img.shields.io/badge/CLAUDE-C8B18E?style=for-the-badge&logo=claude&logoColor=49345F)
+![Antigravity](https://img.shields.io/badge/ANTIGRAVITY-805DA8?style=for-the-badge&logo=google&logoColor=white)
 
 ### Connect With Me
 
