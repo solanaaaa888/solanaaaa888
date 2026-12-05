@@ -1,15 +1,13 @@
 # Hi there, I'm Merlyn Angel Fadrilan! 👋
 
----
-
 I'm a Computer Science student at New Era University with a strong interest in software development, programming, and database management. I'm also keen on UI/UX design, especially creating intuitive, visually appealing, user-friendly digital experiences. I continuously build my technical knowledge and problem-solving skills through coursework and hands-on learning, while exploring emerging technologies and building practical solutions. My goal is to become a well-rounded software developer with a strong foundation in both technology and design.
 
 ---
 
 ### Education
 
-**Bachelor of Science in Computer Science**
-New Era University
+**Bachelor of Science in Computer Science**  
+New Era University  
 2025 – Present
 
 ---
@@ -63,7 +61,3 @@ New Era University
 
 - [LinkedIn](https://www.linkedin.com/in/merlyn-angel-fadrilan-90b1aa402/)
 - [Email](https://mail.google.com/mail/?view=cm\&to=angelfadrilan.ma@gmail.com)
-
----
-
-*Thanks for visiting my GitHub profile! Feel free to explore my repositories and follow along as I continue learning and building.* 💜
